@@ -1,4 +1,4 @@
-import { Accessor, Show, createMemo, createSignal, onMount } from "solid-js";
+import { Show, createMemo, createSignal, onMount, type Accessor } from "solid-js";
 import Button from "./Button";
 import { className, loadSettings, defaultSettings } from "@/utils/util";
 import Link from "./Link";

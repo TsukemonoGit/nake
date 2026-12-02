@@ -1,11 +1,11 @@
 import { className, relayRegex } from "@/utils/util";
 import {
-  Accessor,
   For,
-  Setter,
   Show,
   createMemo,
   createSignal,
+  type Accessor,
+  type Setter,
 } from "solid-js";
 
 export default function RelayHints({

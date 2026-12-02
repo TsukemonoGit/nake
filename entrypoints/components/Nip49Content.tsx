@@ -1,7 +1,7 @@
 import { createSignal, Show } from "solid-js";
 
 import Content from "./Content";
-import { bytesToHex } from "@noble/hashes/utils";
+import { bytesToHex } from "@noble/hashes/utils.js";
 import { decrypt } from "nostr-tools/nip49";
 import { nip19 } from "nostr-tools";
 export default function Nip49Content({ content }: { content: string }) {

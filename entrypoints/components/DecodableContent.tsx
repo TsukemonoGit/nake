@@ -1,15 +1,15 @@
 import { nip19 } from "nostr-tools";
 import {
-  Accessor,
   Match,
   Show,
   Switch,
   createMemo,
   createSignal,
+  type Accessor,
 } from "solid-js";
 import { className } from "@/utils/util";
 import Content from "./Content";
-import {
+import type {
   ProfilePointer,
   EventPointer,
   AddressPointer,

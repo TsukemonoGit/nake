@@ -1,5 +1,5 @@
 import { getPublicKey, nip19 } from "nostr-tools";
-//import { bytesToHex, hexToBytes } from "@noble/hashes/utils";
+//import { bytesToHex, hexToBytes } from "@noble/hashes/utils.js";
 import { decrypt, encrypt } from "nostr-tools/nip49";
 import { storage } from "@wxt-dev/storage";
 export const unixtimeRegex = /^\d{10}$/;

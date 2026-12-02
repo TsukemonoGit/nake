@@ -1,7 +1,7 @@
 import { getPublicKey, nip19 } from "nostr-tools";
 import { createMemo } from "solid-js";
 import { className } from "../../utils/util";
-import { bytesToHex, hexToBytes } from "@noble/hashes/utils";
+import { bytesToHex, hexToBytes } from "@noble/hashes/utils.js";
 import CopyButton from "./CopyButton";
 export default function HecContent({ content }: { content: string }) {
   const nevent = createMemo(() => {
