@@ -5,14 +5,14 @@ import {
   Show,
   onCleanup,
   createEffect,
-  Accessor,
+  type Accessor,
 } from "solid-js";
 import {
-  Settings,
   className,
   nip33Regex,
   nip49Regex,
   unixtimeRegex,
+  type Settings,
 } from "@/utils/util";
 import DecodableContent from "../components/DecodableContent";
 import HexContent from "../components/HexContent";
@@ -124,8 +124,9 @@ export default function MenuComponent(props: {
   };
 
   const handleTouchStart = (e: TouchEvent) => {
-    setIsDragging(true);
     const touch = e.touches[0];
+    if (!touch) return;
+    setIsDragging(true);
     setDragStart({ x: touch.clientX, y: touch.clientY });
     document.addEventListener("touchmove", handleTouchMove);
     document.addEventListener("touchend", handleTouchEnd);
@@ -134,6 +135,7 @@ export default function MenuComponent(props: {
   const handleTouchMove = (e: TouchEvent) => {
     if (!isDragging()) return;
     const touch = e.touches[0];
+    if (!touch) return;
     const dx = touch.clientX - dragStart().x;
     const dy = touch.clientY - dragStart().y;
     setPos((prev) => ({

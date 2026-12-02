@@ -1,6 +1,6 @@
 import { className } from "@/utils/util";
 import CopyButton from "./CopyButton";
-import { Accessor, Show } from "solid-js";
+import { Show, type Accessor } from "solid-js";
 
 export default function Content({
   content,

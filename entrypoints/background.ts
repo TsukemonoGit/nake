@@ -1,5 +1,5 @@
 //background.ts
-import { Settings } from "@/utils/util";
+import type { Settings } from "@/utils/util";
 import { browser } from "wxt/browser";
 
 export default defineBackground(() => {

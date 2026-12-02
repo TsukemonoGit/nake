@@ -1,5 +1,5 @@
 import { className } from "@/utils/util";
-import { JSX } from "solid-js";
+import type { JSX } from "solid-js";
 
 interface Link extends JSX.HTMLAttributes<HTMLAnchorElement> {
   class?: string;

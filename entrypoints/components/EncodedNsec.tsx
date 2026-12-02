@@ -1,6 +1,6 @@
 import { nsecToNpub, toNcryptsec } from "@/utils/util";
 import Content from "./Content";
-import { bytesToHex } from "@noble/hashes/utils";
+import { bytesToHex } from "@noble/hashes/utils.js";
 import { createSignal, Show } from "solid-js";
 
 export default function EncodedNsec({ array }: { array: Uint8Array }) {

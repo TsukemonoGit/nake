@@ -163,10 +163,13 @@ export default defineContentScript({
           left: e.clientX + window.scrollX + 10,
         };
       } else if (e instanceof TouchEvent) {
-        return {
-          top: e.changedTouches[0].clientY + window.scrollY + 20,
-          left: e.changedTouches[0].clientX + window.scrollX + 10,
-        };
+        const touch = e.changedTouches[0];
+        if (touch) {
+          return {
+            top: touch.clientY + window.scrollY + 20,
+            left: touch.clientX + window.scrollX + 10,
+          };
+        }
       }
       return { top: 0, left: 0 };
     }

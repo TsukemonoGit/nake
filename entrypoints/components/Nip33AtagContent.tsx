@@ -1,6 +1,6 @@
 import { className, nip33Regex } from "@/utils/util";
 import { nip19 } from "nostr-tools";
-import { Accessor, createMemo, createSignal } from "solid-js";
+import { createMemo, createSignal, type Accessor } from "solid-js";
 import Content from "./Content";
 import RelayHints from "./RelayHints";
 
@@ -11,8 +11,8 @@ export default function Nip33AtagContent({ content }: { content: string }) {
     if (matches) {
       return {
         kind: Number(matches[1]),
-        pubkey: matches[2],
-        identifier: matches[3],
+        pubkey: matches[2] ?? "",
+        identifier: matches[3] ?? "",
         relays: relayHints(),
       };
     } else {
